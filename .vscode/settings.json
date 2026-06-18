@@ -47,5 +47,27 @@
   ],
   "[shellscript]": {
     "editor.defaultFormatter": "foxundermoon.shell-format"
-  }
+  },
+  "workbench.colorTheme": "GitHub Dark Dimmed",
+  "peacock.color": "#ceace5",
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#e4d2f1",
+    "activityBar.background": "#e4d2f1",
+    "activityBar.foreground": "#15202b",
+    "activityBar.inactiveForeground": "#15202b99",
+    "activityBarBadge.background": "#b785d8",
+    "activityBarBadge.foreground": "#15202b",
+    "commandCenter.border": "#15202b99",
+    "sash.hoverBorder": "#e4d2f1",
+    "statusBar.background": "#ceace5",
+    "statusBar.foreground": "#15202b",
+    "statusBarItem.hoverBackground": "#b785d8",
+    "statusBarItem.remoteBackground": "#ceace5",
+    "statusBarItem.remoteForeground": "#15202b",
+    "titleBar.activeBackground": "#ceace5",
+    "titleBar.activeForeground": "#15202b",
+    "titleBar.inactiveBackground": "#ceace599",
+    "titleBar.inactiveForeground": "#15202b99"
+  },
+  "window.title": "🟣 gen-ai · promptfoo ${separator}${activeEditorShort}"
 }
